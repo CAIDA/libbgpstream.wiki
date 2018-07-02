@@ -7,6 +7,11 @@ https://www.debian.org/doc/manuals/maint-guide/dreq.en.html
 Disable wandio dependency check:
 https://stackoverflow.com/questions/11238134/dpkg-shlibdeps-error-no-dependency-information-found-for
 
+# important notes:
+
+- need to select `library` when initialize the package
+  - `single` binary doesn't really do anything
+
 package requirements:
 ```
 sudo apt-get install zlib1g-dev libbz2-dev libcurl4-openssl-dev
