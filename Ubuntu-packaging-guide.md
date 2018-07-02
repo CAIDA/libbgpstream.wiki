@@ -1,0 +1,9 @@
+Mostly follow the steps here:
+http://packaging.ubuntu.com/html/packaging-new-software.html
+
+Detailed guide on writing the `debian` subfolder files:
+https://www.debian.org/doc/manuals/maint-guide/dreq.en.html
+
+Disable wandio dependency check:
+https://stackoverflow.com/questions/11238134/dpkg-shlibdeps-error-no-dependency-information-found-for
+
