@@ -20,6 +20,9 @@ package requirements:
 ```
 sudo apt-get install zlib1g-dev libbz2-dev libcurl4-openssl-dev
 ```
+# What's in the `debian` directory
+
+https://feeding.cloud.geek.nz/posts/whats-in-a-debian-directory/
 
 # Build Steps:
 
