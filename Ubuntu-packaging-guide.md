@@ -11,7 +11,7 @@ sudo apt-get install zlib1g-dev libbz2-dev libcurl4-openssl-dev debhelper autoto
 
 1. download bgpstream tar file
 1. type command similar to `bzr dh-make hello 2.10 hello-2.10.tar.gz` to extract tar file and create temporary `debian/` directory
-  - **select `single` for package type**
+    - **select `single` for package type**
 1. remove `*ex` `*EX` files
 1. modify `control` file
 1. modify `rules` file (mainly to avoid dependency error)
