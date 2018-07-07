@@ -78,3 +78,16 @@ Inlculde bgpreader, bgpcorsaro, libraries needed to run pybgpstream, and all hea
 bgpstream-dev_1.2.0-1_amd64.deb libdevel optional
 bgpstream_1.2.0-1_amd64.deb libs optional
 ```
+
+## `debian/rules`
+
+```
+#!/usr/bin/make -f
+
+%:
+	dh $@  --with autotools_dev
+
+
+override_dh_shlibdeps:
+	dh_shlibdeps --dpkg-shlibdeps-params=--ignore-missing-info
+```
