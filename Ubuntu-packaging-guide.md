@@ -31,3 +31,50 @@ https://feeding.cloud.geek.nz/posts/whats-in-a-debian-directory/
 3. remove `*ex` `*EX` files
 4. modify `control` file
 5. create and modify `install` file to specify what files to be included in deb
+6. build package by `dpkg-buildpackage -us -uc`
+
+# Important configuration files
+
+## `debian/bgpstream.install`
+
+```
+debian/tmp/usr/bin/* usr/bin
+```
+
+## `debian/bgpstream-dev.install`
+
+```
+debian/tmp/usr/include/* usr/include
+debian/tmp/usr/lib/* usr/lib
+```
+
+## `debian/control`
+
+```
+Source: bgpstream
+Priority: optional
+Maintainer: Mingwei Zhang <mingwei@caida.org>
+Build-Depends: debhelper (>=9),autotools-dev
+Standards-Version: 3.9.6
+Section: libs
+Homepage: https://bgpstream.caida.org
+
+Package: bgpstream
+Section: libs
+Architecture: any
+Description: BGPStream main package
+Inlculde bgpreader, bgpcorsaro, and libraries needed to run pybgpstream
+
+Package: bgpstream-dev
+Section: libdevel
+Architecture: any
+Description: BGPStream developer package
+Inlculde bgpreader, bgpcorsaro, libraries needed to run pybgpstream, and all header files.
+```
+
+## `debian/files`
+
+```
+bgpstream-dev_1.2.0-1_amd64.deb libdevel optional
+bgpstream_1.2.0-1_amd64.deb libs optional
+```
