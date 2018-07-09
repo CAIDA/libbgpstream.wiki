@@ -52,6 +52,17 @@ override_dh_shlibdeps:
   dh_shlibdeps --dpkg-shlibdeps-params=--ignore-missing-info
 ```
 
+# New Installation Guide
+
+## BGPStream 1.2.0
+
+```
+echo "deb http://hammer02.caida.org:18080 $(lsb_release -sc) main" | sudo tee /etc/apt/sources.list.d/bgpstream.list
+sudo wget -O /etc/apt/trusted.gpg.d/bgpstream.gpg http://hammer02.caida.org:18080/keyring.gpg
+sudo apt-get update
+sudo apt-get -y install bgpstream
+```
+
 # Reference
 
 
