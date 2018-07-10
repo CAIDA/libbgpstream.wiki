@@ -54,13 +54,34 @@ override_dh_shlibdeps:
 
 # New Installation Guide
 
-## BGPStream 1.2.0
+## Build local repository with Freight
+
+https://github.com/freight-team/freight
+
+remove package from freight: https://oitibs.com/remove-package-from-freight/
+
+## Add freight repository to you local system
 
 ```
 echo "deb http://hammer02.caida.org:18080 $(lsb_release -sc) main" | sudo tee /etc/apt/sources.list.d/bgpstream.list
 sudo wget -O /etc/apt/trusted.gpg.d/bgpstream.gpg http://hammer02.caida.org:18080/keyring.gpg
 sudo apt-get update
-sudo apt-get -y install bgpstream
+```
+
+## BGPStream 1.2.0
+
+BGPStream 1.2.0 consists of three sub-packages:
+1. `bgpstream1-tools`: includes `bgpreader` and `bgpcorsaro` binaries
+2. `libbgpstream1`: includes run-time shared libraries, which is also depended by `bgpstream-tools`
+3. `libbgpstream1-dev`: includes C header files, which is dependended by `pybgpstream` project
+
+To install any of the package, you will need to first add freight repository to
+your local system (the step above). Then you can just standard `apt-get install`
+command to install any of the subpackages. The dependencies should be
+automatically taken care of.
+
+```
+sudo apt-get -y install bgpstream1-tools
 ```
 
 # Reference
