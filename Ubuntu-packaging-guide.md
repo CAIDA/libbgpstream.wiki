@@ -84,6 +84,13 @@ automatically taken care of.
 sudo apt-get -y install bgpstream1-tools
 ```
 
+# Fresh machine build guide
+
+1. check out github code with `debian` folder
+2. run `autogen.sh` first
+3. install necessary dependencies: `libwandio1-dev` (4.0)
+4. run `debuild -uc -us`
+
 # Reference
 
 
