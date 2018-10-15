@@ -19,6 +19,7 @@ sudo ldconfig
 ## Libbgpstream
 For the simplest build, you should use the following configure command 
 ```
+./autogen.sh
 ./configure --without-transport-kafka --without-kafka --without-betabmp
 make
 make check
