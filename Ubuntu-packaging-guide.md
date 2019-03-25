@@ -107,3 +107,6 @@ Disable wandio dependency check:
 
 What's in the `debian` directory:
 - https://feeding.cloud.geek.nz/posts/whats-in-a-debian-directory/
+
+Create PPA:
+- https://askubuntu.com/questions/71510/how-do-i-create-a-ppa
