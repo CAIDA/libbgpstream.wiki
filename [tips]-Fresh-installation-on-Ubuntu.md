@@ -7,9 +7,9 @@ sudo apt install autoconf libtool build-essential zlib1g-dev libbz2-dev libcurl4
 ```
 mkdir ~/src
 cd ~/src/
-curl -O https://research.wand.net.nz/software/wandio/wandio-4.0.0.tar.gz
-tar zxf wandio-4.0.0.tar.gz
-cd wandio-4.0.0
+curl -O https://research.wand.net.nz/software/wandio/wandio-4.2.1.tar.gz
+tar zxf wandio-4.2.1.tar.gz
+cd wandio-4.2.1
 ./configure
 make
 sudo make install
