@@ -1,0 +1,2 @@
+- `--disable-parser-warnings`: remove warnings like `WARN: NOT_IMPLEMENTED: BGP UPDATE Path Attribute 128 is not yet implemented (parsebgp_bgp_update.c:572)`
+- `--enable-broker-debug`: shows broker debug information
